@@ -82,7 +82,8 @@ input[type="checkbox"] { width: 20px; height: 20px; min-height: 0; accent-color:
 /* ---------- Cards & layout ---------- */
 .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: 22px; }
 .stack > * + * { margin-top: 16px; }
-.topbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 0; }
+.topbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-block: 14px; }
+.topbar .btn { white-space: nowrap; flex: none; }
 .logo-mark { display: flex; align-items: center; gap: 10px; font-weight: 800; text-decoration: none; color: var(--text); }
 .logo-mark .dot { width: 32px; height: 32px; border-radius: 9px; background: var(--brand); display: grid; place-items: center; color: #fff; font-size: 14px; }
 .logo-mark small { display: block; font-weight: 500; color: var(--muted); font-size: 11px; letter-spacing: .02em; }
